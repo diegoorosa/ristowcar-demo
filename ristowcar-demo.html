@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RistowCar — Oficina Mecânica e Auto-Elétrica em Curitiba | Prévia</title>
+<meta name="description" content="Oficina Mecânica e Auto-Elétrica RistowCar — Centro, Curitiba/PR. Nota 4,9 com 532 avaliações no Google. Mecânica geral, auto-elétrica e injeção eletrônica.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1c2733;background:#f4f6f8;line-height:1.55}
+.previa{background:#f59e0b;color:#1c2733;text-align:center;font-weight:700;font-size:.85rem;padding:.5rem 1rem;letter-spacing:.04em}
+header{background:#101c2b;color:#fff;padding:2.6rem 1.25rem 2.2rem;text-align:center}
+header .tag{display:inline-block;background:#e11d48;color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.12em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+header h1{font-size:2.4rem;line-height:1.1;letter-spacing:-.02em}
+header h1 span{color:#f59e0b}
+.rating{margin-top:1.1rem;font-size:1.05rem}
+.rating .stars{color:#f59e0b;font-size:1.3rem;letter-spacing:.1em}
+.rating strong{font-size:1.25rem}
+.btn{display:inline-block;margin-top:1.4rem;background:#25d366;color:#fff;font-weight:800;text-decoration:none;padding:.9rem 1.8rem;border-radius:999px;font-size:1.05rem}
+.btn:hover{background:#1fb857}
+main{max-width:960px;margin:0 auto;padding:0 1.25rem 3rem}
+section{margin-top:2.5rem}
+h2{font-size:1.5rem;margin-bottom:1rem;color:#101c2b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:#fff;border:1px solid #e3e8ee;border-radius:14px;padding:1.2rem}
+.card h3{font-size:1.08rem;margin-bottom:.35rem}
+.card p{color:#526174;font-size:.95rem}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.info .card p{margin:.25rem 0}
+.info .card strong{color:#101c2b}
+.status{display:inline-block;font-weight:800;padding:.15rem .7rem;border-radius:999px;font-size:.85rem}
+.status.open{background:#dcfce7;color:#166534}
+.status.closed{background:#fee2e2;color:#991b1b}
+a.maplink{color:#0b6bcb;font-weight:700}
+footer{background:#101c2b;color:#94a3b8;text-align:center;padding:1.6rem 1rem;font-size:.85rem}
+footer strong{color:#e2e8f0}
+@media(max-width:520px){header h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+<div class="previa">PRÉVIA &bull; Demonstração gratuita do site &mdash; ainda não é o site oficial</div>
+<header>
+  <div class="tag">OFICINA MECÂNICA &bull; CENTRO &mdash; CURITIBA/PR</div>
+  <h1>RISTOW<span>CAR</span></h1>
+  <div class="rating"><span class="stars">★★★★★</span><br><strong>4,9</strong> &middot; 532 avaliações no Google</div>
+  <a class="btn" href="https://wa.me/5541998367023?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20revis%C3%A3o.">Chamar no WhatsApp</a>
+  <p style="margin-top:.8rem;color:#c7d2de;font-size:.95rem">(41) 99836-7023</p>
+</header>
+<main>
+  <section>
+    <h2>Serviços</h2>
+    <div class="grid">
+      <div class="card"><h3>Mecânica Geral</h3><p>Manutenção e reparo do seu carro com diagnóstico preciso e peças de qualidade.</p></div>
+      <div class="card"><h3>Auto-Elétrica</h3><p>Parte elétrica do veículo: bateria, alternador, arranque e sistema elétrico em geral.</p></div>
+      <div class="card"><h3>Injeção Eletrônica</h3><p>Diagnóstico eletrônico e reparo do sistema de injeção do seu carro.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Onde estamos</h2>
+    <div class="info">
+      <div class="card">
+        <h3>Endereço</h3>
+        <p>R. Cruz Machado, 544 &mdash; Centro<br>Curitiba/PR</p>
+        <p><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=-25.431256,-49.277831" target="_blank" rel="noopener">Ver no Google Maps &rarr;</a></p>
+      </div>
+      <div class="card">
+        <h3>Horário</h3>
+        <p><span id="status" class="status open">Aberto agora</span></p>
+        <p>Segunda a sexta: <strong>8h30 às 18h</strong><br>Sábado e domingo: <strong>fechado</strong></p>
+      </div>
+      <div class="card">
+        <h3>Contato</h3>
+        <p>WhatsApp: <strong>(41) 99836-7023</strong></p>
+        <p><a class="btn" style="margin-top:.6rem;padding:.65rem 1.3rem;font-size:.95rem" href="https://wa.me/5541998367023">Chamar no WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><strong>RistowCar</strong> &mdash; Oficina mecânica e auto-elétrica em Curitiba/PR</p>
+  <p style="margin-top:.4rem">Este é um site de demonstração (prévia) criado para a RistowCar avaliar. Não é o site oficial da oficina.</p>
+</footer>
+<script>
+(function(){
+  var now=new Date(), day=now.getDay(), h=now.getHours()+now.getMinutes()/60;
+  var open = day>=1 && day<=5 && h>=8.5 && h<18;
+  var el=document.getElementById('status');
+  el.textContent = open ? 'Aberto agora' : 'Fechado agora';
+  el.className = 'status ' + (open ? 'open' : 'closed');
+})();
+</script>
+</body>
+</html>
